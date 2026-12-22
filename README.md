@@ -1,13 +1,9 @@
-# SecureNotes — Crypto Fails
-
-Projet 2 du module *Développement d'applications sécurisées avec Python* (GDNC2, ENSA Fès, 2026-2027).
-Encadrant : M. Mohammed AIRAJ — Réalisé par Fat et Hiba.
+Projet 2 : Crypto fails
+Encadrant : M. Mohammed AIRAJ — Réalisé par Fati Zahra Bouyahyaoui et Hiba Boukouk.
 
 SecureNotes est une petite application de notes chiffrées (en ligne de commande) qui commet
 volontairement **trois erreurs cryptographiques classiques** (plus une quatrième, facultative),
 montre leur impact avec de vraies attaques, puis les corrige.
-
-> ⚠️ Projet pédagogique. Le mode `vulnerable` contient des failles volontaires : ne jamais l'utiliser en production.
 
 ## Les erreurs et leurs corrections
 
