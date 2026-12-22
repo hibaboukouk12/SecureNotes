@@ -1,5 +1,5 @@
 Projet 2 : Crypto fails
-Encadrant : M. Mohammed AIRAJ — Réalisé par Fati Zahra Bouyahyaoui et Hiba Boukouk.
+Encadrant : M. Mohammed AIRAJ — Réalisé par Fatima Zahra Bouyahyaoui et Hiba Boukouk.
 
 SecureNotes est une petite application de notes chiffrées (en ligne de commande) qui commet
 volontairement **trois erreurs cryptographiques classiques** (plus une quatrième, facultative),
